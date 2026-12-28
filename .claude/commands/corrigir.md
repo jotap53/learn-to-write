@@ -1,27 +1,27 @@
 ---
 description: Mostra no terminal a correção mínima do meu código, só depois do /revisar e de uma nova tentativa minha
-argument-hint: "[exercício] [reconstrucao | variacao | solucao]"
+argument-hint: "[exercício] [1 | 2]"
 ---
 
 Argumento recebido: $ARGUMENTS
 
 Siga as regras do `CLAUDE.md`. Cumpra os passos na ordem e pare quando um deles mandar parar.
 
-## 1. Identificar o arquivo
-- Exercício do repositório: `exercicios/<fase>/<NN-nome>/`. Questão do beecrowd: `plataformas/beecrowd/NUMERO.py`.
-- Se o argumento estiver vazio, se o número existir em mais de um lugar ou se mais de um arquivo da pasta tiver código meu, pergunte qual é.
-- Se o arquivo estiver vazio (ou só com o comentário do link), diga que não há o que corrigir e pare.
+## 1. Identificar o código
+- Exercício do repositório: `exercicios/<fase>/<NN-nome>/codigo.py`, Parte 1 ou Parte 2 (o segundo argumento). Questão do beecrowd: `plataformas/beecrowd/NUMERO.py`.
+- Se o argumento estiver vazio, se o número existir em mais de um lugar ou se as duas partes tiverem código meu e eu não disser qual, pergunte.
+- Se a parte só tiver comentários (ou o arquivo do beecrowd, só o link), diga que não há o que corrigir e pare.
 
 ## 2. Conferir se posso receber a correção
 - **Beecrowd:** veja a coluna "Aceita?" da tabela "Plataformas" do `PROGRESSO.md`. Se a questão não estiver marcada como aceita, não corrija nem dê pistas: me direcione para o `/travei` e pare.
-- **Todos:** só continue se eu já tiver passado pelo `/revisar` neste arquivo **e** alterado o código depois disso.
+- **Todos:** só continue se eu já tiver passado pelo `/revisar` nesta parte **e** alterado o código depois disso.
   - Confirme pela conversa atual, comparando o código revisado com o de agora. O histórico do git mostra que o arquivo mudou, mas não prova que houve revisão.
   - Se não tiver como confirmar, me pergunte e espere a resposta.
   - Se faltar uma das duas coisas, diga qual falta e pare, sem adiantar o que está errado.
 
 ## 3. Executar
-- Execute meu código e mostre, lado a lado, o que ele produz e o que deveria produzir, usando a entrada e a saída esperadas do `exercicio.md` (ou os exemplos do `NUMERO.md`).
-- Se o enunciado não trouxer a saída esperada, como na variação, calcule-a a partir das regras dele, executando uma solução fora do repositório. Não me mostre essa solução.
+- Execute meu código e mostre, lado a lado, o que ele produz e o que deveria produzir, usando a entrada e a saída esperadas da parte, no `.enunciado.md` (ou os exemplos do `NUMERO.md`).
+- Execute o `codigo.py` inteiro e separe a saída de cada parte. Se uma parte atrapalhar a outra, execute só a parte pedida, em uma cópia fora do repositório, e me avise.
 - Para testar outra entrada, use uma cópia fora do repositório. Nunca edite meu arquivo.
 - Se o código estiver certo, diga isso e não invente correção. Pule o "Erros" do passo 4 e só cite melhoria de estilo se houver uma que valha a pena.
 
@@ -50,6 +50,6 @@ Siga as regras do `CLAUDE.md`. Cumpra os passos na ordem e pare quando um deles 
   |-----------|------------|
   ```
 
-- Acrescente uma linha com o exercício e o arquivo (por exemplo, `01-somar-vendas (variacao.py)`) e a data de hoje mais 3 dias, no formato AAAA-MM-DD. Consulte a data no sistema. Se já houver uma linha para o mesmo arquivo, atualize a data em vez de duplicar.
+- Acrescente uma linha com o exercício e a parte (por exemplo, `01-somar-vendas (Parte 2)`) e a data de hoje mais 3 dias, no formato AAAA-MM-DD. Consulte a data no sistema. Se já houver uma linha para a mesma parte, atualize a data em vez de duplicar.
 - Não altere mais nada no `PROGRESSO.md`.
 - Termine dizendo a data registrada.

@@ -1,21 +1,21 @@
 ---
 description: Executa meu código, diz se funciona e aponta o problema e o conceito, sem mostrar a correção
-argument-hint: "[exercício ou questão] [reconstrucao | variacao | solucao]"
+argument-hint: "[exercício ou questão] [1 | 2]"
 ---
 
 Argumento recebido: $ARGUMENTS
 
 Siga as regras do `CLAUDE.md`.
 
-## 1. Identificar o arquivo
-- Exercício do repositório: `exercicios/<fase>/<NN-nome>/`. Questão do beecrowd: `plataformas/beecrowd/NUMERO.py`.
-- Se o argumento estiver vazio, se o número existir em mais de um lugar ou se mais de um arquivo da pasta tiver código meu, pergunte qual é.
-- Se o arquivo estiver vazio (ou só com o comentário do link), diga que não há o que revisar e pare. Se eu não souber como começar, o caminho é o `/travei`.
+## 1. Identificar o código
+- Exercício do repositório: `exercicios/<fase>/<NN-nome>/codigo.py`, Parte 1 ou Parte 2 (o segundo argumento). Questão do beecrowd: `plataformas/beecrowd/NUMERO.py`.
+- Se o argumento estiver vazio, se o número existir em mais de um lugar ou se as duas partes tiverem código meu e eu não disser qual, pergunte.
+- Se a parte só tiver comentários (ou o arquivo do beecrowd, só o link), diga que não há o que revisar e pare. Se eu não souber como começar, o caminho é o `/travei`.
 
 ## 2. Executar
 - Execute meu código antes de dizer qualquer coisa sobre ele.
-- Compare o resultado com a entrada e a saída esperadas do `exercicio.md` ou com os exemplos do `NUMERO.md`. Se o `NUMERO.md` não existir, peça o print da questão pelo `/questao` e pare.
-- Se o enunciado não trouxer a saída esperada, como na variação, calcule-a a partir das regras dele, executando uma solução fora do repositório. Não me mostre essa solução.
+- Compare o resultado com a entrada e a saída esperadas da parte, no `.enunciado.md`, ou com os exemplos do `NUMERO.md`. Se o `NUMERO.md` não existir, peça o print da questão pelo `/questao` e pare.
+- Execute o `codigo.py` inteiro e separe a saída de cada parte. Se uma parte atrapalhar a outra, execute só a parte pedida, em uma cópia fora do repositório, e me avise.
 - Teste também os casos de limite do enunciado (valor igual ao limite, lista com um item só), em uma cópia fora do repositório. Só cobre o que o enunciado pede.
 
 ## 3. Responder

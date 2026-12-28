@@ -16,14 +16,24 @@ Jira: não rastrear
 - Só crie a pasta de uma fase quando eu chegar nela.
 
 ## Arquivos de cada exercício
-- `exercicio.md`, com as seções nesta ordem: "Problema", "Conceito treinado", "Entrada e saída esperadas", "Onde procurar", "Minha previsão", "Lógica em português", "O que achei na documentação", "Onde travei" e "Variação (para o dia seguinte)".
-  - "Minha previsão", "Lógica em português", "O que achei na documentação" e "Onde travei" são preenchidas por mim: crie só os títulos, vazios.
-  - No exercício com exemplo, **não informe a saída do `exemplo.py`**: eu vou prevê-la.
-- Exercícios de lógica 01 a 15: `exercicio.md`, `exemplo.py` com no máximo 20 linhas e sem comentários que expliquem a lógica, mais `reconstrucao.py` e `variacao.py` vazios.
-- Do 16 em diante: sem `exemplo.py`, só `exercicio.md`, mais `solucao.py` e `variacao.py` vazios.
-- A variação deve mudar ao menos uma regra em relação ao `exemplo.py`, não só os dados. Confira isso em cada exercício do lote:
-  - Se mudar só os dados, ajuste o enunciado da variação e confira a saída esperada executando uma solução fora do repositório. Não me mostre essa solução.
-  - Se o `variacao.py` já tiver código meu, não ajuste: me avise.
+Cada pasta tem só dois arquivos, em todas as fases:
+- `.enunciado.md`, com no máximo 25 linhas e estas seções: "Problema", "Entrada e saída esperadas" (Partes 1 e 2) e "Onde procurar".
+- `codigo.py`, criado só com comentários, neste modelo:
+
+  ```python
+  # PARTE 1
+  # Tarefa: (1 a 3 linhas)
+  # Minha lógica:
+
+  # PARTE 2 (dia seguinte)
+  # Tarefa: (1 a 3 linhas, mudando ao menos uma regra da Parte 1)
+  # Minha lógica:
+  ```
+
+- "Minha lógica" e o código são escritos por mim. Crie "Minha lógica" vazia.
+- Não crie arquivo de exemplo. Não coloque dicas, estratégia nem nome de função ou estrutura a usar nos comentários do `codigo.py`.
+- A Parte 2 deve mudar ao menos uma regra da Parte 1, não só os dados. Confira isso em cada exercício do lote.
+- Confira as saídas esperadas das duas partes executando soluções fora do repositório. Não me mostre essas soluções.
 
 ## Onde procurar
 - Use a documentação oficial em português: https://docs.python.org/pt-br/3/
@@ -43,8 +53,8 @@ Jira: não rastrear
 - Só avance de fase quando eu resolver 5 exercícios inéditos seguidos, sem exemplo e sem ver a solução.
 
 ## Regras de mentoria
-- Depois de criados, nunca altere `reconstrucao.py`, `solucao.py`, `variacao.py` nem as seções que eu preencho no `exercicio.md`.
-- Quando eu travar, pergunte o que já tentei e dê uma ajuda por vez, nesta ordem:
+- Depois de criado, nunca edite o `codigo.py`.
+- Só dê ajuda quando eu pedir. Quando eu travar, pergunte o que já tentei e dê uma ajuda por vez, nesta ordem:
   1. pista conceitual;
   2. documentação;
   3. pseudocódigo;
@@ -54,7 +64,7 @@ Jira: não rastrear
 - Seja honesto: não elogie código ruim nem diga que está certo sem executar.
 
 ## Comandos
-- `/hoje`: diz o que estudar no dia, começando pela lista "Refazer". Só lê, não altera nada.
+- `/hoje`: diz o que estudar no dia, começando pela lista "Refazer" e depois pela Parte 2 do exercício anterior. Só lê, não altera nada.
 - `/questao [NUMERO | pular]`: transcreve o print de uma questão do beecrowd ou indica a próxima.
 - `/travei [exercício]`: dá uma ajuda por vez, na ordem das regras de mentoria.
 - `/revisar [exercício]`: executa meu código e aponta o problema e o conceito, sem mostrar a correção.

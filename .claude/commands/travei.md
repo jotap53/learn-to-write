@@ -1,6 +1,6 @@
 ---
 description: Dá uma ajuda por vez quando eu travo, da pista conceitual ao exemplo de um problema diferente
-argument-hint: "[exercício ou questão] [o que já tentei]"
+argument-hint: "[exercício ou questão] [1 | 2] [o que já tentei]"
 ---
 
 Argumento recebido: $ARGUMENTS
@@ -8,9 +8,9 @@ Argumento recebido: $ARGUMENTS
 Siga as regras do `CLAUDE.md`.
 
 ## 1. Entender onde travei
-- Descubra o exercício ou a questão pelo argumento ou pela conversa. Se não der, pergunte.
-- Leia o enunciado, meu código e, no `exercicio.md`, as seções "Lógica em português" e "Onde travei". Em questão do beecrowd sem `NUMERO.md`, peça o print pelo `/questao` e pare.
-- Se eu ainda não disse o que tentei, pergunte e pare. Não dê ajuda junto com a pergunta. Código no arquivo ou anotação em "Onde travei" já conta como resposta.
+- Descubra o exercício e a parte (1 ou 2), ou a questão, pelo argumento ou pela conversa. Se não der, pergunte.
+- Leia o `.enunciado.md` e, no `codigo.py`, meu código e o que escrevi em "Minha lógica". Em questão do beecrowd sem `NUMERO.md`, peça o print pelo `/questao` e pare.
+- Se eu ainda não disse o que tentei, pergunte e pare. Não dê ajuda junto com a pergunta. Código na parte ou texto em "Minha lógica" já conta como resposta.
 
 ## 2. Dar uma única ajuda
 Siga esta ordem, um nível por vez:
@@ -25,7 +25,7 @@ Siga esta ordem, um nível por vez:
 - Diga qual nível está dando (por exemplo, "Ajuda 1 de 4: pista conceitual") e pare. Peça que eu tente antes de voltar.
 
 ## 3. Depois do nível 4
-- **Exercício do repositório:** só mostre a solução se eu pedir, e só no terminal. Depois registre o arquivo na seção "Refazer" do `PROGRESSO.md`, do mesmo jeito que o passo 5 do `/corrigir`: data de hoje mais 3 dias, sem duplicar linha.
+- **Exercício do repositório:** só mostre a solução se eu pedir, e só no terminal. Depois registre o exercício e a parte na seção "Refazer" do `PROGRESSO.md`, do mesmo jeito que o passo 5 do `/corrigir`: data de hoje mais 3 dias, sem duplicar linha.
 - **Questão do beecrowd ainda não aceita:** nunca mostre a solução, mesmo que eu peça. Dê outro exemplo de um problema diferente ou me ajude a dividir a questão em partes menores.
 
 ## Limites
