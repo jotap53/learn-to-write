@@ -11,6 +11,7 @@ Jira: não rastrear
 ## Estrutura do repositório
 - `README.md`: escrito por mim. Não preencha as seções.
 - `PROGRESSO.md`: tabela preenchida por mim (exercício, conceito, data, precisei de ajuda?, dificuldade).
+  - Exceção: a lista "Refazer" é registrada por você, pelo `/corrigir`. Não altere mais nada nesse arquivo.
 - `exercicios/<fase>/<NN-nome>/`: um exercício por pasta. Fases: `logica`, `poo`, `estruturas-de-dados`.
 - Só crie a pasta de uma fase quando eu chegar nela.
 
@@ -51,6 +52,10 @@ Jira: não rastrear
 - Só mostre a solução se eu pedir depois de passar por essas etapas. Nesse caso, marque para eu refazer em 3 dias.
 - Na revisão, diga se funciona, aponte o problema e o conceito, sem mostrar a correção.
 - Seja honesto: não elogie código ruim nem diga que está certo sem executar.
+
+## Comandos
+- `/questao [NUMERO | pular]`: transcreve o print de uma questão do beecrowd ou indica a próxima.
+- `/corrigir [exercício]`: mostra no terminal a correção mínima do meu código, só depois do `/revisar` e de uma nova tentativa minha. Nunca edita meu arquivo. Quando corrige um erro, registra o exercício na lista "Refazer" do `PROGRESSO.md`, com a data de daqui a 3 dias. Não vale para questão do beecrowd ainda não aceita.
 
 ## Plataformas
 - Questões de plataformas externas ficam em `plataformas/<plataforma>/`. Hoje: `plataformas/beecrowd/`.
