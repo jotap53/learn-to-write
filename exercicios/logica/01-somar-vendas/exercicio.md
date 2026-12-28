@@ -20,5 +20,17 @@ Teste a sua reconstrução trocando a lista por esta:
 - Seção: 4.2. Instruções `for`
 - Pergunta: em que ordem o `for` do Python percorre os itens de uma lista, e o que a variável do laço guarda a cada volta?
 
-## Variação (amanhã, em `variacao.py`)
+## Minha previsão
+Minha previsão é que o rsultado será 250 + 320 = 570.
+## Lógica em português
+Para cada venda em Vendas
+Se a venda foi maior que 100
+o total vai ser o total atual (que é 0) + venda (valor que for maior que 100)
+## O que achei na documentação
+
+## Onde travei
+
+## Variação (para o dia seguinte)
+Resolva em `variacao.py`.
+
 Uma loja tem as vendas `[45, 120, 200, 210, 50, 199]`. Some apenas as vendas **entre 50 e 200, incluindo os dois limites**, e mostre o total.

@@ -11,7 +11,7 @@ O frete depende do peso do pacote:
 
 Para cada peso de uma lista, mostre o peso e o frete.
 
-1. Leia o `exemplo.py` e escreva em `plano.md` qual saída você espera. Só depois rode.
+1. Leia o `exemplo.py` e escreva na seção "Minha previsão", mais abaixo, qual saída você espera. Só depois rode.
 2. Feche o exemplo e reescreva o programa do zero em `reconstrucao.py`.
 
 ## Conceito treinado
@@ -34,5 +34,15 @@ Teste a sua reconstrução trocando a lista por esta:
 - Seção: 4.1. Instruções `if`
 - Pergunta: quando mais de uma condição de um `if`/`elif` seria verdadeira, quantos blocos são executados?
 
-## Variação (amanhã, em `variacao.py`)
+## Minha previsão
+
+## Lógica em português
+
+## O que achei na documentação
+
+## Onde travei
+
+## Variação (para o dia seguinte)
+Resolva em `variacao.py`.
+
 As notas de uma turma são `[9.5, 7, 6.9, 5, 3]`. Classifique cada nota: **A** se for 9 ou mais, **B** se for 7 ou mais, **C** se for 5 ou mais e **D** nos outros casos. Mostre cada nota com a sua letra e, no final, quantas notas ficaram com **A**.

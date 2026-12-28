@@ -3,7 +3,7 @@
 ## Problema
 Escreva uma função `maior_venda(vendas)` que recebe uma lista de números e **devolve** (com `return`) o maior deles, **sem usar** `max()`. Depois chame a função e mostre o resultado.
 
-1. Leia o `exemplo.py` e escreva em `plano.md` qual saída você espera. Só depois rode.
+1. Leia o `exemplo.py` e escreva na seção "Minha previsão", mais abaixo, qual saída você espera. Só depois rode.
 2. Feche o exemplo e reescreva o programa do zero em `reconstrucao.py`.
 
 ## Conceito treinado
@@ -20,5 +20,15 @@ Teste a sua reconstrução com estas chamadas:
 - Seção: 4.8. Definindo funções
 - Pergunta: que valor uma função devolve quando ela termina sem passar por nenhum `return`?
 
-## Variação (amanhã, em `variacao.py`)
+## Minha previsão
+
+## Lógica em português
+
+## O que achei na documentação
+
+## Onde travei
+
+## Variação (para o dia seguinte)
+Resolva em `variacao.py`.
+
 Escreva uma função `contar_acima(valores, limite)` que devolve quantos valores da lista são **maiores que** `limite`. Chame-a com `([250, 80, 100, 40, 320], 100)` e com `([1, 2, 3], 10)` e mostre os dois resultados.

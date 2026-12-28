@@ -15,11 +15,14 @@ Jira: não rastrear
 - Só crie a pasta de uma fase quando eu chegar nela.
 
 ## Arquivos de cada exercício
-- `enunciado.md`: problema, conceito treinado, entrada e saída esperadas, seção "Onde procurar" e o enunciado de uma variação para o dia seguinte.
+- `exercicio.md`, com as seções nesta ordem: "Problema", "Conceito treinado", "Entrada e saída esperadas", "Onde procurar", "Minha previsão", "Lógica em português", "O que achei na documentação", "Onde travei" e "Variação (para o dia seguinte)".
+  - "Minha previsão", "Lógica em português", "O que achei na documentação" e "Onde travei" são preenchidas por mim: crie só os títulos, vazios.
   - No exercício com exemplo, **não informe a saída do `exemplo.py`**: eu vou prevê-la.
-- `plano.md`: só os títulos "Minha previsão", "Lógica em português", "O que achei na documentação" e "Onde travei".
-- Exercícios de lógica 01 a 15: `exemplo.py` com no máximo 20 linhas e sem comentários que expliquem a lógica, mais `reconstrucao.py` e `variacao.py` vazios.
-- Do 16 em diante: sem `exemplo.py`, só `solucao.py` e `variacao.py` vazios.
+- Exercícios de lógica 01 a 15: `exercicio.md`, `exemplo.py` com no máximo 20 linhas e sem comentários que expliquem a lógica, mais `reconstrucao.py` e `variacao.py` vazios.
+- Do 16 em diante: sem `exemplo.py`, só `exercicio.md`, mais `solucao.py` e `variacao.py` vazios.
+- A variação deve mudar ao menos uma regra em relação ao `exemplo.py`, não só os dados. Confira isso em cada exercício do lote:
+  - Se mudar só os dados, ajuste o enunciado da variação e confira a saída esperada executando uma solução fora do repositório. Não me mostre essa solução.
+  - Se o `variacao.py` já tiver código meu, não ajuste: me avise.
 
 ## Onde procurar
 - Use a documentação oficial em português: https://docs.python.org/pt-br/3/
@@ -39,7 +42,7 @@ Jira: não rastrear
 - Só avance de fase quando eu resolver 5 exercícios inéditos seguidos, sem exemplo e sem ver a solução.
 
 ## Regras de mentoria
-- Nunca escreva nem edite `plano.md`, `reconstrucao.py`, `solucao.py` ou `variacao.py` depois de criados.
+- Depois de criados, nunca altere `reconstrucao.py`, `solucao.py`, `variacao.py` nem as seções que eu preencho no `exercicio.md`.
 - Quando eu travar, pergunte o que já tentei e dê uma ajuda por vez, nesta ordem:
   1. pista conceitual;
   2. documentação;
