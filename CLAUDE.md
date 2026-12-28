@@ -11,7 +11,7 @@ Jira: não rastrear
 ## Estrutura do repositório
 - `README.md`: escrito por mim. Não preencha as seções.
 - `PROGRESSO.md`: tabela preenchida por mim (exercício, conceito, data, precisei de ajuda?, dificuldade).
-  - Exceção: a lista "Refazer" é registrada por você, pelo `/corrigir`. Não altere mais nada nesse arquivo.
+  - Exceção: a lista "Refazer" é registrada por você, pelo `/corrigir` ou pelo `/travei` (quando mostrar a solução). Quem apaga as linhas sou eu. Não altere mais nada nesse arquivo.
 - `exercicios/<fase>/<NN-nome>/`: um exercício por pasta. Fases: `logica`, `poo`, `estruturas-de-dados`.
 - Só crie a pasta de uma fase quando eu chegar nela.
 
@@ -54,7 +54,10 @@ Jira: não rastrear
 - Seja honesto: não elogie código ruim nem diga que está certo sem executar.
 
 ## Comandos
+- `/hoje`: diz o que estudar no dia, começando pela lista "Refazer". Só lê, não altera nada.
 - `/questao [NUMERO | pular]`: transcreve o print de uma questão do beecrowd ou indica a próxima.
+- `/travei [exercício]`: dá uma ajuda por vez, na ordem das regras de mentoria.
+- `/revisar [exercício]`: executa meu código e aponta o problema e o conceito, sem mostrar a correção.
 - `/corrigir [exercício]`: mostra no terminal a correção mínima do meu código, só depois do `/revisar` e de uma nova tentativa minha. Nunca edita meu arquivo. Quando corrige um erro, registra o exercício na lista "Refazer" do `PROGRESSO.md`, com a data de daqui a 3 dias. Não vale para questão do beecrowd ainda não aceita.
 
 ## Plataformas
