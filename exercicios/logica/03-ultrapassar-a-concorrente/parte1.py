@@ -20,9 +20,3 @@ print(f"Meses: {meses}\nLoja A: {loja_a}\nLoja B: {loja_b}")
 
 2. No mês 7, a A ultrapassa a B, dessa maneira o algoritmo "se livra" do laço.
 '''
-
-
-# PARTE 2 (dia seguinte)
-# Tarefa: agora a loja B perde clientes. Descubra em quantos meses a loja A
-# chega ao dobro de clientes da loja B, ou mais, e quantos cada uma tem.
-# Meu plano (antes do código):

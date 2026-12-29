@@ -14,11 +14,6 @@ for venda in vendas:
 
 print(f'Total das vendas acima de 100: {total}')
 
-# PARTE 2 (dia seguinte)
-# Tarefa: some apenas as vendas entre 50 e 200, incluindo os dois limites,
-# e mostre o total.
-# Meu plano (antes do código):
-
 # Minha previsão:
 # Minha previsão é que o rsultado será 250 + 320 = 570.
 # Onde travei:

@@ -16,15 +16,17 @@ Jira: não rastrear
 - Só crie a pasta de uma fase quando eu chegar nela.
 
 ## Arquivos de cada exercício
-Cada pasta tem só dois arquivos, em todas as fases:
+Cada pasta tem só três arquivos, em todas as fases:
 - `.enunciado.md`, com no máximo 25 linhas e estas seções: "Problema", "Entrada e saída esperadas" (Partes 1 e 2) e "Onde procurar".
-- `codigo.py`, criado só com comentários, neste modelo:
+- `parte1.py` e `parte2.py`, um para cada parte, para eu executar cada uma sozinha. São criados só com comentários, nestes modelos:
 
   ```python
   # PARTE 1
   # Tarefa: (1 a 3 linhas)
   # Meu plano (antes do código):
+  ```
 
+  ```python
   # PARTE 2 (dia seguinte)
   # Tarefa: (1 a 3 linhas, mudando ao menos uma regra da Parte 1)
   # Meu plano (antes do código):
@@ -33,7 +35,7 @@ Cada pasta tem só dois arquivos, em todas as fases:
 - "Meu plano (antes do código)" e o código são escritos por mim. Crie o campo do plano vazio.
 - O plano é escrito por mim antes do código, em 3 a 6 linhas, em português e sem sintaxe de Python. Se o código mudar o plano, eu anoto o que mudou, sem apagar o original.
 - As regras do plano não valem para questões do beecrowd.
-- Não crie arquivo de exemplo. Não coloque dicas, estratégia nem nome de função ou estrutura a usar nos comentários do `codigo.py`.
+- Não crie arquivo de exemplo. Não coloque dicas, estratégia nem nome de função ou estrutura a usar nos comentários do `parte1.py` e do `parte2.py`.
 - A Parte 2 deve mudar ao menos uma regra da Parte 1, não só os dados. Confira isso em cada exercício do lote.
 - Confira as saídas esperadas das duas partes executando soluções fora do repositório. Não me mostre essas soluções.
 
@@ -55,7 +57,7 @@ Cada pasta tem só dois arquivos, em todas as fases:
 - Só avance de fase quando eu resolver 5 exercícios inéditos seguidos, sem exemplo e sem ver a solução.
 
 ## Regras de mentoria
-- Depois de criado, nunca edite o `codigo.py`.
+- Depois de criados, nunca edite o `parte1.py` nem o `parte2.py`.
 - Só dê ajuda quando eu pedir. Quando eu travar, pergunte o que já tentei e dê uma ajuda por vez, nesta ordem:
   1. pista conceitual;
   2. documentação;

@@ -9,7 +9,7 @@ Siga as regras do `CLAUDE.md`.
 
 ## 1. Entender onde travei
 - Descubra o exercício e a parte (1 ou 2), ou a questão, pelo argumento ou pela conversa. Se não der, pergunte.
-- Leia o `.enunciado.md` e, no `codigo.py`, meu código e o que escrevi em "Meu plano (antes do código)". Em questão do beecrowd sem `NUMERO.md`, peça o print pelo `/questao` e pare.
+- Leia o `.enunciado.md` e, no arquivo da parte (`parte1.py` ou `parte2.py`), meu código e o que escrevi em "Meu plano (antes do código)". Em questão do beecrowd sem `NUMERO.md`, peça o print pelo `/questao` e pare.
 - Se o plano da parte estiver vazio, peça que eu o escreva e pare, mesmo que já haja código. Se eu disser que não consigo planejar, dê a ajuda 1. Isso não vale para questões do beecrowd.
 - Se eu ainda não disse o que tentei, pergunte e pare. Não dê ajuda junto com a pergunta. Código na parte ou texto em "Meu plano (antes do código)" já conta como resposta.
 

@@ -8,7 +8,7 @@ Argumento recebido: $ARGUMENTS
 Siga as regras do `CLAUDE.md`. Cumpra os passos na ordem e pare quando um deles mandar parar.
 
 ## 1. Identificar o código
-- Exercício do repositório: `exercicios/<fase>/<NN-nome>/codigo.py`, Parte 1 ou Parte 2 (o segundo argumento). Questão do beecrowd: `plataformas/beecrowd/NUMERO.py`.
+- Exercício do repositório: `exercicios/<fase>/<NN-nome>/`, `parte1.py` ou `parte2.py` (o segundo argumento, 1 ou 2). Questão do beecrowd: `plataformas/beecrowd/NUMERO.py`.
 - Se o argumento estiver vazio, se o número existir em mais de um lugar ou se as duas partes tiverem código meu e eu não disser qual, pergunte.
 - Se a parte só tiver comentários (ou o arquivo do beecrowd, só o link), diga que não há o que corrigir e pare.
 
@@ -21,7 +21,7 @@ Siga as regras do `CLAUDE.md`. Cumpra os passos na ordem e pare quando um deles 
 
 ## 3. Executar
 - Execute meu código e mostre, lado a lado, o que ele produz e o que deveria produzir, usando a entrada e a saída esperadas da parte, no `.enunciado.md` (ou os exemplos do `NUMERO.md`).
-- Execute o `codigo.py` inteiro e separe a saída de cada parte. Se uma parte atrapalhar a outra, execute só a parte pedida, em uma cópia fora do repositório, e me avise.
+- Execute só o arquivo da parte pedida, com limite de tempo de 10 segundos. Se ele não terminar, trate como laço infinito e me avise.
 - Para testar outra entrada, use uma cópia fora do repositório. Nunca edite meu arquivo.
 - Se o código estiver certo, diga isso e não invente correção. Pule o "Erros" do passo 4 e só cite melhoria de estilo se houver uma que valha a pena.
 

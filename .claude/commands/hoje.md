@@ -6,7 +6,7 @@ Monte meu plano de estudo de hoje, que cabe em 1 hora. Este comando só lê: nã
 
 ## 1. Levantar a situação
 - Consulte a data de hoje no sistema.
-- Leia o `PROGRESSO.md` (exercícios, "Plataformas" e "Refazer", se existir) e veja o que já tem código meu: cada parte dos `codigo.py` em `exercicios/` e os arquivos de `plataformas/beecrowd/`. Comentário não conta como código.
+- Leia o `PROGRESSO.md` (exercícios, "Plataformas" e "Refazer", se existir) e veja o que já tem código meu: cada `parte1.py` e `parte2.py` em `exercicios/` e os arquivos de `plataformas/beecrowd/`. Comentário não conta como código.
 - A tabela pode estar desatualizada. Se a Parte 1 tiver código e o exercício não estiver na tabela, conte-o como feito, mas me lembre de preencher a linha.
 - Não execute nem avalie meu código aqui: isso é do `/revisar`.
 
@@ -20,7 +20,7 @@ Monte meu plano de estudo de hoje, que cabe em 1 hora. Este comando só lê: nã
 - Se o lote acabou, diga que posso pedir os próximos 5. Não os crie.
 
 ## 3. Responder
-- **Hoje:** o item principal, com a parte e os links do `.enunciado.md` e do `codigo.py`, e o motivo em uma frase.
+- **Hoje:** o item principal, com a parte e os links do `.enunciado.md` e do arquivo da parte (`parte1.py` ou `parte2.py`), e o motivo em uma frase.
 - **Se sobrar tempo:** o segundo item, se houver.
 - **Pendências:** linhas que faltam no `PROGRESSO.md` e próximas datas de "Refazer", se houver.
 - Seja curto. Não dê dicas e não explique o conceito.

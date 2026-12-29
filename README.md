@@ -7,10 +7,10 @@ Meu repositório de estudo para voltar a escrever Python com autonomia. Reúne e
 Entendo código quando leio, mas minha escrita está enferrujada: ainda preciso consultar até para escrever um `for` com `if` ou uma função com `return`. Aqui eu treino escrever do zero, 1 hora por dia.
 
 ## Como funciona
-Cada exercício fica em `exercicios/<fase>/<NN-nome>/` e tem dois arquivos:
+Cada exercício fica em `exercicios/<fase>/<NN-nome>/` e tem três arquivos:
 
 - `.enunciado.md`: o problema, a entrada e a saída esperadas e onde procurar na documentação.
-- `codigo.py`: meu plano (antes do código) e meu código.
+- `parte1.py` e `parte2.py`: meu plano (antes do código) e meu código de cada parte.
 
 Todo exercício tem duas partes. A Parte 2 fica para o dia seguinte e muda ao menos uma regra da Parte 1.
 
