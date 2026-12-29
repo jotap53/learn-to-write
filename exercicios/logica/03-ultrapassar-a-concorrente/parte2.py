@@ -4,18 +4,18 @@
 # Meu plano (antes do código):
 
 '''
-1. a variável meses começará zerada, e as variáveis de cada loja começará com os números atuais, 310 e 290, respectivamente.
+1. a variável meses começará zerada, e as variáveis de cada loja começará com os números atuais, 100 e 220, respectivamente.
 
 2. As iterações do laço agora continuarão sendo a soma para a loja A e a subtração para a loja B.
 '''
 
 meses = 0
-loja_a = 310
-loja_b = 290
+loja_a = 100
+loja_b = 220
 
-while loja_a >= loja_b:
+while pow(2, loja_a) >= loja_b:
     meses = meses + 1
     loja_a = loja_a + 30
-    loja_b = loja_b + 10
-
+    loja_b = loja_b - 15
+    
 print(f"Meses: {meses}\nLoja A: {loja_a}\nLoja B: {loja_b}")
