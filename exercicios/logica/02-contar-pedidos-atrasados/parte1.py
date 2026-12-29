@@ -1,7 +1,12 @@
-# PARTE 1
-# Tarefa: conte quantos pedidos estão atrasados (mais de 30 dias)
-# e quantos estão no prazo.
-# Meu plano (antes do código):
+"""
+PARTE 1
+
+Tarefa: conte quantos pedidos estão atrasados (mais de 30 dias)
+e quantos estão no prazo.
+
+Meu plano (antes do código):
+
+"""
 
 prazos = [31, 30, 90, 1]
 atrasados = 0

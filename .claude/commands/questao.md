@@ -17,7 +17,7 @@ Escolha o modo:
    Exceção: se o argumento for `pular`, siga para o passo 4. A questão pulada continua pendente.
 4. Se a última foi aceita, se pedi para pular ou se não há nenhuma, a **próxima** é o maior número que aparece na tabela ou em `plataformas/beecrowd/`, mais 1. Se não houver nenhum, a próxima é a **1001**.
 5. Se `plataformas/beecrowd/NUMERO.py` da próxima ainda não existir, crie-o contendo apenas esta linha:
-   `# https://judge.beecrowd.com/pt/problems/view/NUMERO`
+   `"""https://judge.beecrowd.com/pt/problems/view/NUMERO"""`
 6. Me passe o link e pare.
    - Não acesse o site.
    - Não crie o `NUMERO.md`: ele só nasce quando eu mandar o print.
@@ -36,7 +36,7 @@ Escolha o modo:
 3. Se algo estiver cortado, ilegível ou faltando (uma seção, uma linha, um exemplo), não complete por conta própria. Marque o ponto no arquivo com `[ILEGÍVEL]` ou `[CORTADO]` e me avise do que faltou, para eu mandar outro print.
 4. Se `plataformas/beecrowd/NUMERO.md` já existir, me mostre o que mudaria e pergunte antes de sobrescrever.
 5. Se `plataformas/beecrowd/NUMERO.py` ainda não existir, crie-o contendo apenas esta linha:
-   `# https://judge.beecrowd.com/pt/problems/view/NUMERO`
+   `"""https://judge.beecrowd.com/pt/problems/view/NUMERO"""`
    Se já existir, não toque nele.
 6. Não acrescente dicas, conceito envolvido, estratégia nem código, nem no `.md`, nem no `.py`, nem na resposta.
 7. Ao terminar, diga só quais arquivos foram criados e se houve trechos cortados ou ilegíveis.

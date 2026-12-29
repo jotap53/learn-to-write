@@ -18,24 +18,34 @@ Jira: não rastrear
 ## Arquivos de cada exercício
 Cada pasta tem só três arquivos, em todas as fases:
 - `.enunciado.md`, com no máximo 25 linhas e estas seções: "Problema", "Entrada e saída esperadas" (Partes 1 e 2) e "Onde procurar".
-- `parte1.py` e `parte2.py`, um para cada parte, para eu executar cada uma sozinha. São criados só com comentários, nestes modelos:
+- `parte1.py` e `parte2.py`, um para cada parte, para eu executar cada uma sozinha. São criados só com o texto entre `"""`, sem `#`, nestes modelos:
 
   ```python
-  # PARTE 1
-  # Tarefa: (1 a 3 linhas)
-  # Meu plano (antes do código):
+  """
+  PARTE 1
+
+  Tarefa: (1 a 3 linhas)
+
+  Meu plano (antes do código):
+
+  """
   ```
 
   ```python
-  # PARTE 2 (dia seguinte)
-  # Tarefa: (1 a 3 linhas, mudando ao menos uma regra da Parte 1)
-  # Meu plano (antes do código):
+  """
+  PARTE 2 (dia seguinte)
+
+  Tarefa: (1 a 3 linhas, mudando ao menos uma regra da Parte 1)
+
+  Meu plano (antes do código):
+
+  """
   ```
 
 - "Meu plano (antes do código)" e o código são escritos por mim. Crie o campo do plano vazio.
 - O plano é escrito por mim antes do código, em 3 a 6 linhas, em português e sem sintaxe de Python. Se o código mudar o plano, eu anoto o que mudou, sem apagar o original.
 - As regras do plano não valem para questões do beecrowd.
-- Não crie arquivo de exemplo. Não coloque dicas, estratégia nem nome de função ou estrutura a usar nos comentários do `parte1.py` e do `parte2.py`.
+- Não crie arquivo de exemplo. Não coloque dicas, estratégia nem nome de função ou estrutura a usar no texto do `parte1.py` e do `parte2.py`.
 - A Parte 2 deve mudar ao menos uma regra da Parte 1, não só os dados. Confira isso em cada exercício do lote.
 - Confira as saídas esperadas das duas partes executando soluções fora do repositório. Não me mostre essas soluções.
 
@@ -78,7 +88,7 @@ Cada pasta tem só três arquivos, em todas as fases:
 - Questões de plataformas externas ficam em `plataformas/<plataforma>/`. Hoje: `plataformas/beecrowd/`.
 - Quando eu mandar o print de uma questão (comando `/questao`), crie `plataformas/beecrowd/NUMERO.md` com a transcrição fiel: enunciado, entrada, saída e exemplos.
 - Se algo estiver cortado ou ilegível, me avise. Nunca complete por conta própria.
-- Se `NUMERO.py` ainda não existir, crie-o só com o comentário do link: `# https://judge.beecrowd.com/pt/problems/view/NUMERO`.
+- Se `NUMERO.py` ainda não existir, crie-o só com o link entre aspas triplas: `"""https://judge.beecrowd.com/pt/problems/view/NUMERO"""`.
 - Não acrescente dicas, conceito envolvido, estratégia nem código.
 - Use o `NUMERO.md` como referência quando eu pedir ajuda ou revisão dessa questão. As regras de mentoria valem igual.
 - `plataformas/**/*.md` fica no `.gitignore`: as transcrições não vão para o repositório.
