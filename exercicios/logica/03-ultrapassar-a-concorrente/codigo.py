@@ -1,6 +1,7 @@
 # PARTE 1
 # Tarefa: descubra em quantos meses a loja A passa a loja B
 # e quantos clientes cada uma tem nesse mês.
+# Meu plano (antes do código):
 
 meses = 0
 loja_a = 100
@@ -13,7 +14,7 @@ while loja_b >= loja_a:
 
 print(f"Meses: {meses}\nLoja A: {loja_a}\nLoja B: {loja_b}")
 
-# Minha lógica:
+# Por que funciona:
 '''
 1. O laço continua quando a loja empata por que o ele está condicionado a duas questões: ser maior ou ser igual. No mês 6, as lojas empatam, obrigando o laço iterar mais uma vez.
 
@@ -24,4 +25,4 @@ print(f"Meses: {meses}\nLoja A: {loja_a}\nLoja B: {loja_b}")
 # PARTE 2 (dia seguinte)
 # Tarefa: agora a loja B perde clientes. Descubra em quantos meses a loja A
 # chega ao dobro de clientes da loja B, ou mais, e quantos cada uma tem.
-# Minha lógica:
+# Meu plano (antes do código):

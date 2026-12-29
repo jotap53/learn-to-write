@@ -10,7 +10,7 @@ Entendo código quando leio, mas minha escrita está enferrujada: ainda preciso 
 Cada exercício fica em `exercicios/<fase>/<NN-nome>/` e tem dois arquivos:
 
 - `.enunciado.md`: o problema, a entrada e a saída esperadas e onde procurar na documentação.
-- `codigo.py`: minha lógica em português e meu código.
+- `codigo.py`: meu plano (antes do código) e meu código.
 
 Todo exercício tem duas partes. A Parte 2 fica para o dia seguinte e muda ao menos uma regra da Parte 1.
 

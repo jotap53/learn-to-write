@@ -19,6 +19,7 @@ Siga as regras do `CLAUDE.md`.
 - Teste também os casos de limite do enunciado (valor igual ao limite, lista com um item só), em uma cópia fora do repositório. Só cobre o que o enunciado pede.
 
 ## 3. Responder
+- **Plano** (não vale para questões do beecrowd): se "Meu plano (antes do código)" estiver vazio na parte revisada, avise na primeira linha da resposta e revise normalmente. Se houver plano, diga onde o código se afastou dele, sem mostrar a correção.
 - **Funciona?** Sim, não ou em parte. Mostre o que o código produziu e o que deveria produzir.
 - **Problemas**, do mais grave para o menos grave. Para cada um: a linha, o que acontece de errado e o conceito envolvido.
 - **Estilo**, separado dos problemas e só se valer a pena: no máximo dois pontos sobre clareza ou nomes.

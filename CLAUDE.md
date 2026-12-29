@@ -23,14 +23,16 @@ Cada pasta tem só dois arquivos, em todas as fases:
   ```python
   # PARTE 1
   # Tarefa: (1 a 3 linhas)
-  # Minha lógica:
+  # Meu plano (antes do código):
 
   # PARTE 2 (dia seguinte)
   # Tarefa: (1 a 3 linhas, mudando ao menos uma regra da Parte 1)
-  # Minha lógica:
+  # Meu plano (antes do código):
   ```
 
-- "Minha lógica" e o código são escritos por mim. Crie "Minha lógica" vazia.
+- "Meu plano (antes do código)" e o código são escritos por mim. Crie o campo do plano vazio.
+- O plano é escrito por mim antes do código, em 3 a 6 linhas, em português e sem sintaxe de Python. Se o código mudar o plano, eu anoto o que mudou, sem apagar o original.
+- As regras do plano não valem para questões do beecrowd.
 - Não crie arquivo de exemplo. Não coloque dicas, estratégia nem nome de função ou estrutura a usar nos comentários do `codigo.py`.
 - A Parte 2 deve mudar ao menos uma regra da Parte 1, não só os dados. Confira isso em cada exercício do lote.
 - Confira as saídas esperadas das duas partes executando soluções fora do repositório. Não me mostre essas soluções.
