@@ -10,4 +10,4 @@
 
 | Questão | Data | Tentativas | Aceita? | Precisei de ajuda? | Conceito |
 |---------|------|------------|---------|--------------------|----------|
-|         |      |            |         |                    |          |
+| 1000 | 2026-12-29 | 1 | Sim | Não | Saída com `print` |
