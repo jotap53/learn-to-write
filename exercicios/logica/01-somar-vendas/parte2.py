@@ -1,8 +1,21 @@
 """
 PARTE 2 (dia seguinte)
 
-Tarefa: some apenas as vendas entre 50 e 200, incluindo os dois limites,
-e mostre o total.
+# 01 — Somar vendas
+
+## Problema
+Dada uma lista de vendas, some apenas as vendas **maiores que 100** e mostre o total.
+
+## Entrada e saída esperadas
+**Parte 2**
+- Tarefa: some apenas as vendas entre 50 e 200, incluindo os dois limites, e mostre o total.
+- Entrada: `[45, 120, 200, 210, 50, 199]`
+- Saída: `Total das vendas entre 50 e 200: 569`
+
+## Onde procurar
+- Página: [Mais ferramentas de controle de fluxo](https://docs.python.org/pt-br/3/tutorial/controlflow.html)
+- Seção: 4.2. Instruções `for`
+- Pergunta: em que ordem o `for` do Python percorre os itens de uma lista, e o que a variável do laço guarda a cada volta?
 
 Meu plano (antes do código):
 

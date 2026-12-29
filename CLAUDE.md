@@ -17,14 +17,14 @@ Jira: não rastrear
 
 ## Arquivos de cada exercício
 Cada pasta tem só três arquivos, em todas as fases:
-- `.enunciado.md`, com no máximo 25 linhas e estas seções: "Problema", "Entrada e saída esperadas" (Partes 1 e 2) e "Onde procurar".
+- `.enunciado.md`, com no máximo 25 linhas e estas seções: "Problema", "Entrada e saída esperadas" (Partes 1 e 2, cada uma começando por uma linha "Tarefa") e "Onde procurar".
 - `parte1.py` e `parte2.py`, um para cada parte, para eu executar cada uma sozinha. São criados só com o texto entre `"""`, sem `#`, nestes modelos:
 
   ```python
   """
   PARTE 1
 
-  Tarefa: (1 a 3 linhas)
+  (texto do `.enunciado.md`, só com a Parte 1)
 
   Meu plano (antes do código):
 
@@ -35,13 +35,14 @@ Cada pasta tem só três arquivos, em todas as fases:
   """
   PARTE 2 (dia seguinte)
 
-  Tarefa: (1 a 3 linhas, mudando ao menos uma regra da Parte 1)
+  (texto do `.enunciado.md`, só com a Parte 2)
 
   Meu plano (antes do código):
 
   """
   ```
 
+- Só o `.enunciado.md` traz as duas partes. Cada `.py` copia dele, palavra por palavra, o título, "Problema", "Onde procurar" e apenas a sua parte de "Entrada e saída esperadas". O `parte1.py` nunca mostra a Parte 2, nem o contrário.
 - "Meu plano (antes do código)" e o código são escritos por mim. Crie o campo do plano vazio.
 - O plano é escrito por mim antes do código, em 3 a 6 linhas, em português e sem sintaxe de Python. Se o código mudar o plano, eu anoto o que mudou, sem apagar o original.
 - As regras do plano não valem para questões do beecrowd.

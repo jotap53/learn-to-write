@@ -1,8 +1,21 @@
 """
 PARTE 2 (dia seguinte)
 
-Tarefa: agora a loja B perde clientes. Descubra em quantos meses a loja A
-chega ao dobro de clientes da loja B, ou mais, e quantos cada uma tem.
+# 03 — Ultrapassar a concorrente
+
+## Problema
+A loja A tem menos clientes que a loja B, mas ganha mais clientes por mês. Descubra em quantos meses a loja A **passa** a loja B e quantos clientes cada uma tem nesse mês. Empatar não é passar.
+
+## Entrada e saída esperadas
+**Parte 2**
+- Tarefa: agora a loja B perde clientes. Descubra em quantos meses a loja A chega ao dobro de clientes da loja B, ou mais, e quantos cada uma tem.
+- Entrada: loja A com `100` clientes, ganhando `30` por mês; loja B com `220`, perdendo `15` por mês
+- Saída, uma por linha: `Meses: 6`, `Loja A: 280` e `Loja B: 130`
+
+## Onde procurar
+- Página: [Uma introdução informal ao Python](https://docs.python.org/pt-br/3/tutorial/introduction.html)
+- Seção: 3.2. Primeiros passos para a programação
+- Pergunta: em que momento a condição do `while` é verificada, e o que faz o laço parar?
 
 Meu plano (antes do código):
 
