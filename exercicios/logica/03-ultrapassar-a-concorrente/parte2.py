@@ -28,7 +28,7 @@ meses = 0
 loja_a = 100
 loja_b = 220
 
-while pow(2, loja_a) >= loja_b:
+while loja_a < (loja_b * 2):
     meses = meses + 1
     loja_a = loja_a + 30
     loja_b = loja_b - 15
